@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --gray:#39414e;
+    --green:#3fb950; --cyan:#39c5cf; --blue:#58a6ff; --text:#e6edf3; --dim:#8b949e;
+  }
+  *{margin:0;box-sizing:border-box}
+  body{background:#010409;display:flex;align-items:center;justify-content:center;
+       min-height:100vh;padding:60px;font-family:"SF Mono","JetBrains Mono",Menlo,monospace}
+  .win{width:1240px;background:var(--bg);border:1px solid #30363d;border-radius:12px;
+       box-shadow:0 24px 80px rgba(0,0,0,.6);overflow:hidden}
+  .bar{height:38px;background:var(--panel);display:flex;align-items:center;gap:8px;
+       padding:0 16px;border-bottom:1px solid #30363d}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .r{background:#ff5f56}.y{background:#ffbd2e}.g{background:#27c93f}
+  .title{color:var(--dim);font-size:13px;margin-left:10px}
+  .body{padding:30px 26px 26px}
+  .prompt{color:var(--dim);font-size:16px;line-height:1.9}
+  .prompt .u{color:var(--green)}
+  .prompt .p{color:var(--blue)}
+  .caret{color:var(--text)}
+  .status{margin-top:22px;font-size:15px;letter-spacing:0;white-space:nowrap;
+          color:var(--text);background:#010409;padding:13px 16px;border-radius:8px;
+          border:1px solid #21262d}
+  .div{color:var(--gray);margin:0 9px}
+  .dim{color:var(--dim)}
+  .green{color:var(--green)}.cyan{color:var(--cyan)}.blue{color:var(--blue)}
+  .gray{color:var(--gray)}
+  .cap{margin-top:18px;color:var(--dim);font-size:14px;text-align:center}
+  b{font-weight:600}
+</style></head><body>
+  <div class="win">
+    <div class="bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="title">claude-code — statusline</span></div>
+    <div class="body">
+      <div class="prompt"><span class="u">qs</span><span class="dim">@mac</span> <span class="p">~/Projects/myapp</span> <span class="caret">❯</span> <span class="dim">claude</span></div>
+      <div class="status"><!--
+     -->📁<span class="dim">myapp</span><span class="div">│</span><!--
+     -->Opus4.8<span class="div">│</span><!--
+     -->ctx<span class="green">🧠</span><span class="green">███</span><span class="gray">███████</span>30%<span class="div">│</span><!--
+     -->5h <span class="cyan">⚡</span><span class="cyan">███████</span><span class="gray">███</span>70% <span class="blue">⏳</span><span class="blue">█████</span><span class="gray">█████</span> 2h30m<span class="div">│</span><!--
+     -->7d <span class="cyan">⚡</span><span class="cyan">█████</span><span class="gray">█████</span>50% <span class="blue">⏳</span><span class="blue">█████</span><span class="gray">█████</span> 3d11h<!--
+   --></div>
+      <div class="cap"><b style="color:#e6edf3">⚡</b> 额度剩余 &nbsp;·&nbsp; <b style="color:#e6edf3">⏳</b> 时间剩余 &nbsp;·&nbsp; ⚡ 掉得比 ⏳ 快 = 会在重置前耗光，该减速</div>
+    </div>
+  </div>
+</body></html>

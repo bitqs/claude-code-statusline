@@ -2,11 +2,7 @@
 
 A rate-limit-aware [statusline](https://docs.claude.com/en/docs/claude-code/statusline) for **Claude Code** — so you can see at a glance how much of your usage window is left and when it resets, without ever hitting a surprise limit mid-task.
 
-```
-📁 myapp │ Opus4.8 │ ctx🧠███▁▁▁▁▁▁▁30% │ 5h ⚡███████▁▁▁70% ⏳█████▁▁▁▁▁ 2h30m │ 7d ⚡█████▁▁▁▁▁50% ⏳█████▁▁▁▁▁ 3d11h
-```
-
-*(In a real terminal each bar is color-coded: green context meter, cyan quota bars, blue time bars.)*
+![claude-code-statusline](assets/statusline.png)
 
 ## What it shows
 
